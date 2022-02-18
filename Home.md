@@ -6,4 +6,4 @@ The purpose of this web app is to facilitate the communication between school pa
 
 At this stage, the app is still in heavy development and not yet usable.
 
-More details to come when available.
+MOSCOW features available here: [MOSCOW]
