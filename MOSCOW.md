@@ -1,4 +1,4 @@
-#Must have
+# Must have
 * Registration for public users
 * Password recovery
 * Own profile edition for authenticated users
@@ -9,13 +9,13 @@
 * Multilangage
 * Access control in the backend
 
-#Should Have
+# Should Have
 * Possibility to had pictures for book owners
 * Possibility to enter geolocalisation in the profile
 * Access control in the frontend
 
-#Could have
+# Could have
 * Darkmode
 
-#Won't have
+# Won't have
 * Purchase included
